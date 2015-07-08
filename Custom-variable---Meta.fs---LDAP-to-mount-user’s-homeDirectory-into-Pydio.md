@@ -50,3 +50,9 @@ In Pydio folder, create a folder myCode
 `# mkdir /usr/share/pydio/myCode`  
 `# touch /usr/share/pydio/myCode/mapUserHome.php`  
 `# chown www-data:www-data -R /usr/share/pydio/myCode`
+
+And another code test
+
+<code lang="php">
+print "A nice hello world test";
+</code>
