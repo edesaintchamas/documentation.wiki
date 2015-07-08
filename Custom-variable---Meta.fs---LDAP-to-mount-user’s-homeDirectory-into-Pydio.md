@@ -54,13 +54,9 @@ In Pydio folder, create a folder myCode
 And another code test
 
 <code lang="php">
-<?php
-
 function hello($text) {
   return 'Hello ' . $text;
 }
 
 print hello('world');
-
-?>
 </code>
