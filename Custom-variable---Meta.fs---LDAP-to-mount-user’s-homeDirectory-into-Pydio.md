@@ -12,3 +12,10 @@ For example:
 
 `# mkdir /mnt/metafs`
 
+set permission
+
+`# chown www-data:www-data -R /mnt/metafs`
+
+In Pydio, go to Globall Settings >> Workspaces >> Click “new workspace”
+Workspace Name: HomeDirectory
+*Note: specify the PATH of this workspace is folder you’ve created.
