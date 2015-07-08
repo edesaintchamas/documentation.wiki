@@ -4,7 +4,7 @@ Customization a variable on Pydio is a interested feature that helps you resolve
 The objective of this article is mount automatically user’s home directory in to Pydio each time user login and umount when he/she logout.
 The value of home directory is mapped from ldap
 
-# Create a workspace for mounting
+## Create a workspace for mounting
 
 We create a new workspace to content the user’s home directory in Pydio
 Create a folder for mounting. Be sure that this folder is empty (otherwise, the mount command will generate an error)
