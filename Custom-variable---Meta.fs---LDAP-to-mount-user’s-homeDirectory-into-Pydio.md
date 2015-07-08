@@ -47,6 +47,6 @@ In the Dialog:
 
 In Pydio folder, create a folder myCode
 
-`# mkdir /usr/share/pydio/myCode`
-`# touch /usr/share/pydio/myCode/mapUserHome.php`
-`# chown www-data:www-data -R /usr/share/pydio/myCode`
+> # mkdir /usr/share/pydio/myCode
+> # touch /usr/share/pydio/myCode/mapUserHome.php
+> # chown www-data:www-data -R /usr/share/pydio/myCode
